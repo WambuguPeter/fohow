@@ -1,0 +1,71 @@
+.user-menu-container {
+  position: relative;
+  display: inline-block;
+}
+
+.user-icon-btn {
+  background: transparent;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: #334155;
+}
+
+.user-icon-btn:hover {
+  background: rgba(0,0,0,0.05);
+  border-radius: 50%;
+}
+
+.user-dropdown {
+  position: absolute;
+  top: 45px; /* Adjust as needed */
+  right: 10px;
+
+  background: white;
+  width: 100px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 22px rgba(0, 0, 0, 0.18);
+  padding: 10px 0;
+  z-index: 99999; /* Ensures it is ABOVE header and content */
+
+  animation: fadeIn 0.22s ease-out;
+}
+
+
+/* Dropdown links base styling */
+.dropdown-item {
+  display: block;
+  padding: 12px 18px;
+  font-size: 14px;
+  color: #0f172a;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover background (keep your original) */
+.dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+/* Underline animation */
+.dropdown-item::after {
+  content: "";
+  position: absolute;
+  left: 18px; /* matches horizontal padding for perfect alignment */
+  bottom: 8px; 
+  width: 0%;
+  height: 2px;
+  background-color: #059669; /* emerald green */
+  transition: width 0.3s ease;
+}
+
+/* Animate underline left → right */
+.dropdown-item:hover::after {
+  width: calc(100% - 36px); /* subtract side padding (18px + 18px) */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

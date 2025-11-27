@@ -1,0 +1,56 @@
+.qv-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1);   /* Less dark */
+  backdrop-filter: blur(0.5px);   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 0;
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.qv-content {
+  position: relative;
+  max-width: 90vw;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+
+  animation: slideUp 0.35s ease-out forwards;
+}
+
+.qv-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.qv-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ffffffdd;
+  border: none;
+  border-radius: 50%;
+  padding: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.qv-close-btn:hover {
+  background: #eee;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

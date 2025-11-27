@@ -1,0 +1,135 @@
+/* ===== Overall layout refinements ===== */
+.shop-container {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .shop-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Sidebar styling ===== */
+.sidebar {
+  position: sticky;
+  top: 120px;
+}
+
+.sidebar-section {
+  margin-bottom: 2rem;
+}
+
+.sidebar h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.sidebar label {
+  cursor: pointer;
+}
+
+.sidebar input[type="radio"] {
+  accent-color: #059669;
+}
+
+/* ===== Product grid ===== */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  transition: all 0.25s ease;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  border-color: #34d399;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Product image behavior ===== */
+.product-image-box {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+}
+
+.product-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===== Badge style ===== */
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #059669;
+  color: white;
+  font-size: 0.75rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+/* ===== Rating stars ===== */
+.rating-stars svg.filled {
+  color: #facc15;
+  fill: #facc15;
+}
+
+.rating-stars svg.empty {
+  color: #cbd5e1;
+}
+
+/* ===== Pricing section ===== */
+.price-section {
+  margin-top: 10px;
+}
+
+.price-section .old-price {
+  text-decoration: line-through;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.price-section .member-price {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ===== Search and sorting bar ===== */
+.search-sort-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .search-sort-bar {
+    flex-direction: row;
+  }
+}
+
+/* ===== Pagination ===== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 3rem;
+}

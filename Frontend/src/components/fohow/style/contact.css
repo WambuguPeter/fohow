@@ -1,0 +1,31 @@
+/* Ensure two-column sections are equal height */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem; /* space between the two */
+}
+
+.contact-card,
+.contact-form {
+  height: 100%; /* make both equal height */
+}
+
+/* Map bigger than the cards */
+.contact-map {
+  margin-top: 4rem;
+  width: 100%;
+  height: 100%; /* bigger height for map */
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr; /* stack on smaller screens */
+  }
+  
+  .contact-map {
+    height: 350px; /* smaller on mobile */
+  }
+}
